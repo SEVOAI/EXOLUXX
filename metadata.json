@@ -1,0 +1,8 @@
+{
+  "name": "تيم اكسولكس - Team Exolux",
+  "description": "المنصة الرسمية لتيم اكسولكس - تجربة مرعبة ومثيرة تشمل دردشة جماعية، مقاطع فيديو مرعبة، وأدوات متقدمة.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
